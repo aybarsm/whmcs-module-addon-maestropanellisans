@@ -10,3 +10,7 @@ class MaestroPanelLisans {
 		$result=mysql_fetch_assoc( mysql_query( "select * from  tbladdonmodules where module='maestropanellisans' and setting='testmode' ORDER BY value DESC LIMIT 1" ) );
 		$testmode=$result['value'];
         if ( $testmode )
+            $this->host = "http://sandbox.maestropanel.net/Api/v1/License/";
+        else
+            $this->host = "https://secure.maestropanel.com/Api/v1/License/";
+    }
