@@ -14,3 +14,7 @@ class MaestroPanelLisans {
         else
             $this->host = "https://secure.maestropanel.com/Api/v1/License/";
     }
+    private function parseJson( $json ) {
+        $data = json_decode( $json );
+        return $data;
+    }
