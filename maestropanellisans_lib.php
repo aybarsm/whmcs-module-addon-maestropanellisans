@@ -22,3 +22,7 @@ class MaestroPanelLisans {
     public function create( $period, $ln, $licenseip ) {
         $command = $this->host . "New?key=" . $this->apiKey  . "&period=" . $period . "&licenseName=" . urlencode( $ln ) . "&ipaddr=" . $licenseip;
         return $this->sendRequest( $command );
+
+    }
+
+    public function reissue( $lc ) {
