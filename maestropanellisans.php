@@ -18,3 +18,7 @@ function maestropanellisans_config() {
             "testmode" => array ( "FriendlyName" => "Test Modu", "Type" => "yesno", "Size" => "25" )
         ) );
     return $configarray;
+}
+
+function maestropanellisans_activate() {
+}
