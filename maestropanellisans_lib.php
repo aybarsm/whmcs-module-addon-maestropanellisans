@@ -26,3 +26,6 @@ class MaestroPanelLisans {
     }
 
     public function reissue( $lc ) {
+        $command = $this->host . "ReIssue?key=" . $this->apiKey  . "&licenseCode=" . $lc;
+        return $this->sendRequest( $command );
+    }
