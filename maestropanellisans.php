@@ -22,3 +22,9 @@ function maestropanellisans_config() {
 
 function maestropanellisans_activate() {
 }
+
+function maestropanellisans_deactivate() {
+}
+
+function maestropanellisans_upgrade( $vars ) {
+}
