@@ -34,3 +34,7 @@ class MaestroPanelLisans {
         $command = $this->host . "Show?key=" . $this->apiKey  . "&licenseCode=" . $lc;
         return $this->sendRequest( $command, 'GET' );
     }
+	
+	public function ListLicenses( $query ) {
+        $command = $this->host . "List?key=" . $this->apiKey  . "&query=" . $query;
+        return $this->sendRequest( $command, 'GET' );
