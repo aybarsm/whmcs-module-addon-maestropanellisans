@@ -33,3 +33,8 @@ function maestropanellisans_createlicense($license_name, $license_type, $license
 	$actionresult=array();
 		$result=mysql_fetch_assoc( mysql_query( "select * from  tbladdonmodules where module='maestropanellisans' and setting='licensenameprefix' ORDER BY value DESC LIMIT 1" ) );
 		$licensename=$result["value"] . $license_name;
+			if ($licensename == "" or $license_type == ""){
+			$actionresult["result"]="ERR";
+			$actionresult["reason"]="Create new license failed. Reason: <b>Parameters cannot be empty!</b>";
+		}elseif (!empty($_POST["licenseip"])){
+			$checkip=explode(".", $license_ip);
