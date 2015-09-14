@@ -38,3 +38,8 @@ function maestropanellisans_createlicense($license_name, $license_type, $license
 			$actionresult["reason"]="Create new license failed. Reason: <b>Parameters cannot be empty!</b>";
 		}elseif (!empty($_POST["licenseip"])){
 			$checkip=explode(".", $license_ip);
+			if ((!is_array($checkip)) or (count($checkip) != 4)){
+				$actionresult["result"]="ERR";
+				$actionresult["reason"]="Create new license failed. Reason: <b>IP is not valid!</b>";
+			}
+		}elseif (strlen($licensename) > 140){
