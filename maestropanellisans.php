@@ -43,3 +43,8 @@ function maestropanellisans_createlicense($license_name, $license_type, $license
 				$actionresult["reason"]="Create new license failed. Reason: <b>IP is not valid!</b>";
 			}
 		}elseif (strlen($licensename) > 140){
+			$actionresult["result"]="ERR";
+			$actionresult["reason"]="Create new license failed. Reason: <b>License name prefix + license name cannot excess 140 chars!</b>";
+		}elseif ((!ctype_alnum($license_name)) and ($api == "0")){
+			$actionresult["result"]="ERR";
+			$actionresult["reason"]="Create new license failed. Reason: <b>License name has to be alphanumeric!</b>";
