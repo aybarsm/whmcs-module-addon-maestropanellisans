@@ -48,3 +48,8 @@ function maestropanellisans_createlicense($license_name, $license_type, $license
 		}elseif ((!ctype_alnum($license_name)) and ($api == "0")){
 			$actionresult["result"]="ERR";
 			$actionresult["reason"]="Create new license failed. Reason: <b>License name has to be alphanumeric!</b>";
+		}
+		
+		if ($actionresult["result"] != "ERR"){
+			$mp = new MaestroPanelLisans();
+			$createnewlicense = $mp->create( $license_type, $licensename, $license_ip );
