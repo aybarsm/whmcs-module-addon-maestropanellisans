@@ -58,3 +58,8 @@ function maestropanellisans_createlicense($license_name, $license_type, $license
 				$actionresult["reason"]="New license created successfully. <br>License Code: <b>" . $createnewlicense->license->licenseCode . "</b><br>License Name: <b>" . $createnewlicense->license->licenseName . "</b>";
 				$actionresult["lid"]=$createnewlicense->license->licenseCode;
 				logModuleCall('maestropanellisans','AdminCreate','Admin ID: ' . $_SESSION['adminid'] . PHP_EOL . 'IP: ' . $_SERVER['REMOTE_ADDR'] . PHP_EOL . 'License Code: ' . $createnewlicense->license->licenseCode . PHP_EOL . 'License Type: ' . $license_type,'OK','','');
+			}else{
+				$actionresult["result"]="ERR";
+				$actionresult["reason"]="Create new license failed. Reason: <b>" . $createnewlicense->Message . "</b>";
+			}
+		}
