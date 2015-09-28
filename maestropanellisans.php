@@ -63,3 +63,8 @@ function maestropanellisans_createlicense($license_name, $license_type, $license
 				$actionresult["reason"]="Create new license failed. Reason: <b>" . $createnewlicense->Message . "</b>";
 			}
 		}
+	return $actionresult;
+}
+
+function maestropanellisans_cancellicense($license_code){
+	$actionresult=array();
