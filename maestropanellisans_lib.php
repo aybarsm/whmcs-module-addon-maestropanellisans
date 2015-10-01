@@ -42,3 +42,6 @@ class MaestroPanelLisans {
 	
 	public function CancelLicense( $lc ) {
         $command = $this->host . "Cancel?key=" . $this->apiKey  . "&licenseCode=" . $lc;
+        return $this->sendRequest( $command );
+    }
+	
