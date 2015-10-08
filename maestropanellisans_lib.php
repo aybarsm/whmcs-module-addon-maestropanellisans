@@ -48,3 +48,6 @@ class MaestroPanelLisans {
 	public function ToggleAutoRenew( $lc, $action ) {
         $command = $this->host . $action . "AutoRenew?key=" . $this->apiKey  . "&licenseCode=" . $lc;
         return $this->sendRequest( $command );
+    }
+	
+    private function sendRequest( $command, $method = 'POST' ) {
