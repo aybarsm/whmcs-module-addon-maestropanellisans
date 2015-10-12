@@ -51,3 +51,6 @@ class MaestroPanelLisans {
     }
 	
     private function sendRequest( $command, $method = 'POST' ) {
+        $command .= "&format=json";
+        $ch = curl_init( $command );
+        curl_setopt( $ch, CURLOPT_SSL_VERIFYHOST, 0 );
