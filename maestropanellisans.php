@@ -68,3 +68,8 @@ function maestropanellisans_createlicense($license_name, $license_type, $license
 
 function maestropanellisans_cancellicense($license_code){
 	$actionresult=array();
+	$mp = new MaestroPanelLisans();
+	$cancellicense = $mp->CancelLicense( $license_code );
+		
+		if( !$cancellicense->errorCode ){
+				$actionresult["result"]="OK";
