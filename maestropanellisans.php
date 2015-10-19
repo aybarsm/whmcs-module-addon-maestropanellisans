@@ -73,3 +73,8 @@ function maestropanellisans_cancellicense($license_code){
 		
 		if( !$cancellicense->errorCode ){
 				$actionresult["result"]="OK";
+				$actionresult["reason"]="License cancelled successfully. <br>License Code: <b>" . $license_code . "</b>";
+			}else{
+				$actionresult["result"]="ERR";
+				$actionresult["reason"]="Create new license failed. Reason: <b>" . $cancellicense->Message . "</b>";
+		}
