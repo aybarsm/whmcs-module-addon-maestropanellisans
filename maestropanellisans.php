@@ -78,3 +78,8 @@ function maestropanellisans_cancellicense($license_code){
 				$actionresult["result"]="ERR";
 				$actionresult["reason"]="Create new license failed. Reason: <b>" . $cancellicense->Message . "</b>";
 		}
+	return $actionresult;
+}
+
+function maestropanellisans_toggleautorenew($license_code, $auto_renew){
+	$actionresult=array();
