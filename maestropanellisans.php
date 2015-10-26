@@ -83,3 +83,8 @@ function maestropanellisans_cancellicense($license_code){
 
 function maestropanellisans_toggleautorenew($license_code, $auto_renew){
 	$actionresult=array();
+	$mp = new MaestroPanelLisans();
+	$toggleautorenew = $mp->ToggleAutoRenew(  $license_code, $auto_renew );
+		$actionresult=array();
+		if( !$toggleautorenew->errorCode ){
+			$actionresult["result"]="OK";
