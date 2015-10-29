@@ -88,3 +88,8 @@ function maestropanellisans_toggleautorenew($license_code, $auto_renew){
 		$actionresult=array();
 		if( !$toggleautorenew->errorCode ){
 			$actionresult["result"]="OK";
+			$actionresult["reason"]="Auto renew has been <b>" . strtolower($auto_renew) . "d</b>.<br>License Code: <b>" . $_POST["licensecode"] . "</b>";
+			logModuleCall('maestropanellisans','Admin'.$auto_renew.'AutoRenew','Admin ID: ' . $_SESSION['adminid'] . PHP_EOL . 'IP: ' . $_SERVER['REMOTE_ADDR'] . PHP_EOL . 'License Code: ' . $license_code,'OK','','');
+		}
+		else{
+			$actionresult["result"]="ERR";
