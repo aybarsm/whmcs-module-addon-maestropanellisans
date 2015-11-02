@@ -93,3 +93,7 @@ function maestropanellisans_toggleautorenew($license_code, $auto_renew){
 		}
 		else{
 			$actionresult["result"]="ERR";
+			$actionresult["reason"]="Auto renew " . strtolower($auto_renew) . " failed. Reason: <b>" . $toggleautorenew->Message . "</b>";
+		}
+	return $actionresult;
+}
