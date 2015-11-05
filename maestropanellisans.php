@@ -97,3 +97,9 @@ function maestropanellisans_toggleautorenew($license_code, $auto_renew){
 		}
 	return $actionresult;
 }
+
+function maestropanellisans_reissuelicense($license_code){
+	$actionresult=array();
+	$mp = new MaestroPanelLisans();
+	$reissuelicense = $mp->reissue($license_code);
+		$actionresult=array();
