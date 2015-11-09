@@ -103,3 +103,8 @@ function maestropanellisans_reissuelicense($license_code){
 	$mp = new MaestroPanelLisans();
 	$reissuelicense = $mp->reissue($license_code);
 		$actionresult=array();
+		if( !$reissuelicense->errorCode ){
+			$actionresult["result"]="OK";
+			$actionresult["reason"]="License has been reissued. <br>License Code: <b>" . $_POST["licensecode"] . "</b>";
+			logModuleCall('maestropanellisans','AdminReissue','Admin ID: ' . $_SESSION['adminid'] . PHP_EOL . 'IP: ' . $_SERVER['REMOTE_ADDR'] . PHP_EOL . 'License Code: ' . $license_code,'OK','','');
+		}
