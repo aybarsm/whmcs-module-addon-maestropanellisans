@@ -113,3 +113,8 @@ function maestropanellisans_reissuelicense($license_code){
 			$actionresult["reason"]="Reissue failed. Reason: " . $reissuelicense->Message;
 		}
 	return $actionresult;
+}
+
+function maestropanellisans_output( $vars ) {
+	$actionresult=array();
+    $mp = new MaestroPanelLisans();
