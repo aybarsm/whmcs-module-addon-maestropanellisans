@@ -118,3 +118,8 @@ function maestropanellisans_reissuelicense($license_code){
 function maestropanellisans_output( $vars ) {
 	$actionresult=array();
     $mp = new MaestroPanelLisans();
+	if ($_POST["action"] == "ReissueLicense"){
+		$actionresult=maestropanellisans_reissuelicense($_POST["licensecode"]);
+	}elseif ($_POST["action"] == "ToggleAutoRenew"){
+		$actionresult=maestropanellisans_toggleautorenew($_POST["licensecode"], $_POST["autorenew"]);
+	}elseif ($_POST["action"] == "NewLicense"){
