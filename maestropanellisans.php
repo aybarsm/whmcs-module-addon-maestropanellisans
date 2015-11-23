@@ -123,3 +123,8 @@ function maestropanellisans_output( $vars ) {
 	}elseif ($_POST["action"] == "ToggleAutoRenew"){
 		$actionresult=maestropanellisans_toggleautorenew($_POST["licensecode"], $_POST["autorenew"]);
 	}elseif ($_POST["action"] == "NewLicense"){
+		echo '<br><div align="center"><form action="addonmodules.php?module=maestropanellisans" method="post">
+<table width="50%" border="0">
+  <tr>
+    <td>License Name</td>
+    <td><input name="licensename" type="text" size="30" autocomplete="off" /></td>
