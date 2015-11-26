@@ -128,3 +128,8 @@ function maestropanellisans_output( $vars ) {
   <tr>
     <td>License Name</td>
     <td><input name="licensename" type="text" size="30" autocomplete="off" /></td>
+  </tr>
+  <tr>
+    <td>License IP</td>
+    <td><input name="licenseip" type="text" size="30" autocomplete="off" /></td>
+  </tr>
