@@ -133,3 +133,8 @@ function maestropanellisans_output( $vars ) {
     <td>License IP</td>
     <td><input name="licenseip" type="text" size="30" autocomplete="off" /></td>
   </tr>
+  <tr>
+    <td>License Type</td>
+    <td><select name="licensetype">
+    <option value="free10">Free 10 Domains</option>
+    <option value="free30">Free 30 Domains</option>
