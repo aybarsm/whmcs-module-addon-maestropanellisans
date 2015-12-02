@@ -138,3 +138,8 @@ function maestropanellisans_output( $vars ) {
     <td><select name="licensetype">
     <option value="free10">Free 10 Domains</option>
     <option value="free30">Free 30 Domains</option>
+    <option value="monthly">Monthly - Unlimited Domains</option>
+    <option value="yearly">Yearly - Unlimited Domains</option>
+    </select></td>
+  </tr>
+  <tr>
