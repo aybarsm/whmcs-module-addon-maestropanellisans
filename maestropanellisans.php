@@ -143,3 +143,8 @@ function maestropanellisans_output( $vars ) {
     </select></td>
   </tr>
   <tr>
+    <td>&nbsp;</td>
+    <td><input name="" type="submit" value="Create New License" /></td>
+  </tr>
+</table>
+<input name="action" id="action" type="hidden" value="CreateNewLicense" />
