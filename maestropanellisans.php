@@ -148,3 +148,8 @@ function maestropanellisans_output( $vars ) {
   </tr>
 </table>
 <input name="action" id="action" type="hidden" value="CreateNewLicense" />
+</form></div></br>';
+	}elseif ($_POST["action"] == "CreateNewLicense"){
+		$actionresult=maestropanellisans_createlicense($_POST["licensename"], $_POST["licensetype"], $_POST["licenseip"]);
+	}elseif ($_POST["action"] == "CancelLicense"){
+		$actionresult=maestropanellisans_cancellicense($_POST["licensecode"]);
