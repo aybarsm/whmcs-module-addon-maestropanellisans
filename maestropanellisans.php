@@ -153,3 +153,8 @@ function maestropanellisans_output( $vars ) {
 		$actionresult=maestropanellisans_createlicense($_POST["licensename"], $_POST["licensetype"], $_POST["licenseip"]);
 	}elseif ($_POST["action"] == "CancelLicense"){
 		$actionresult=maestropanellisans_cancellicense($_POST["licensecode"]);
+	}
+	
+	if (is_array($actionresult)){
+		if ($actionresult["result"] == "OK"){
+			echo '<div class="successbox"><strong><span class="title">API Command OK</span></strong><br>' . $actionresult["reason"] . '</div>';
