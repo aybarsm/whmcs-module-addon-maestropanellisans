@@ -158,3 +158,8 @@ function maestropanellisans_output( $vars ) {
 	if (is_array($actionresult)){
 		if ($actionresult["result"] == "OK"){
 			echo '<div class="successbox"><strong><span class="title">API Command OK</span></strong><br>' . $actionresult["reason"] . '</div>';
+			$actionresult="";
+		}elseif ($actionresult["result"] == "ERR"){
+			echo '<div class="errorbox"><strong><span class="title">API Command Error</span></strong><br>' . $actionresult["reason"] . '</div>';
+			$actionresult="";
+		}
