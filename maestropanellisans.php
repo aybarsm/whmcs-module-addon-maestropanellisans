@@ -163,3 +163,8 @@ function maestropanellisans_output( $vars ) {
 			echo '<div class="errorbox"><strong><span class="title">API Command Error</span></strong><br>' . $actionresult["reason"] . '</div>';
 			$actionresult="";
 		}
+	}
+	
+	$request = $mp->ListLicenses( );
+	$licenselist = $request->license;
+	echo '
