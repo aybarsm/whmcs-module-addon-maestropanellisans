@@ -168,3 +168,8 @@ function maestropanellisans_output( $vars ) {
 	$request = $mp->ListLicenses( );
 	$licenselist = $request->license;
 	echo '
+	<script type="text/javascript">
+	function FormSubmit(action, licensecode, autorenew) {
+		document.sendaction.action.value = action;
+		document.sendaction.licensecode.value = licensecode;
+		document.sendaction.autorenew.value = autorenew;
