@@ -173,3 +173,8 @@ function maestropanellisans_output( $vars ) {
 		document.sendaction.action.value = action;
 		document.sendaction.licensecode.value = licensecode;
 		document.sendaction.autorenew.value = autorenew;
+		document.sendaction.submit();
+		}
+	</script>
+	<table width="100%" border="0">
+	<tr>
