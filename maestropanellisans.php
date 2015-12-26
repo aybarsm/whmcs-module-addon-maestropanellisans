@@ -178,3 +178,8 @@ function maestropanellisans_output( $vars ) {
 	</script>
 	<table width="100%" border="0">
 	<tr>
+    <td align="center"><table width="30%" border="0">
+  <tr>
+	<td><form action="addonmodules.php?module=maestropanellisans" method="post" name="showlicenses">
+	Show License(s):&nbsp;&nbsp;&nbsp;
+	<select name="licensestatus" onchange="this.form.submit();">
