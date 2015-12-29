@@ -183,3 +183,8 @@ function maestropanellisans_output( $vars ) {
 	<td><form action="addonmodules.php?module=maestropanellisans" method="post" name="showlicenses">
 	Show License(s):&nbsp;&nbsp;&nbsp;
 	<select name="licensestatus" onchange="this.form.submit();">
+	<option value="" ' . ($_POST["licensestatus"] == "" ? 'selected="selected"' : '') . '>ALL</option>
+	<option value="Active" ' . ($_POST["licensestatus"] == "Active" ? 'selected="selected"' : '') . '>Active</option>
+	<option value="Passive" ' . ($_POST["licensestatus"] == "Passive" ? 'selected="selected"' : '') . '>Passive</option>
+	<option value="Cancelled" ' . ($_POST["licensestatus"] == "Cancelled" ? 'selected="selected"' : '') . '>Cancelled</option>
+	<option value="Pending" ' . ($_POST["licensestatus"] == "Pending" ? 'selected="selected"' : '') . '>Pending</option>
