@@ -188,3 +188,8 @@ function maestropanellisans_output( $vars ) {
 	<option value="Passive" ' . ($_POST["licensestatus"] == "Passive" ? 'selected="selected"' : '') . '>Passive</option>
 	<option value="Cancelled" ' . ($_POST["licensestatus"] == "Cancelled" ? 'selected="selected"' : '') . '>Cancelled</option>
 	<option value="Pending" ' . ($_POST["licensestatus"] == "Pending" ? 'selected="selected"' : '') . '>Pending</option>
+	<option value="Expired" ' . ($_POST["licensestatus"] == "Expired" ? 'selected="selected"' : '') . '>Expired</option>
+	<option value="RenewPending" ' . ($_POST["licensestatus"] == "RenewPending" ? 'selected="selected"' : '') . '>RenewPending</option>
+    </select></form></td>
+    <td><input name="" value="New License" type="button" onclick="FormSubmit(\'NewLicense\');" /></td>
+  </tr>
