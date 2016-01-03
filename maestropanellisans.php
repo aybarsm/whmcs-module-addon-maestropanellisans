@@ -193,3 +193,8 @@ function maestropanellisans_output( $vars ) {
     </select></form></td>
     <td><input name="" value="New License" type="button" onclick="FormSubmit(\'NewLicense\');" /></td>
   </tr>
+</table></td>
+  </tr>
+  <tr>
+    <td>&nbsp;</td>
+  </tr>
