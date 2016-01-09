@@ -202,3 +202,7 @@ function maestropanellisans_output( $vars ) {
     <td><table width="100%" border="0">
   <tr>
     <td><b>LicenseCode</b></td>
+    <td><b>LicenseName</b></td>
+    <td><b>IP</b></td>
+    <td><b>Expiration</b></td>
+    <td><b>Status</b></td>
