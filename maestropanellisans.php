@@ -206,3 +206,7 @@ function maestropanellisans_output( $vars ) {
     <td><b>IP</b></td>
     <td><b>Expiration</b></td>
     <td><b>Status</b></td>
+	<td><b>AutoRenew</b></td>
+    <td><b>Addons</b></td>
+	<td><b>Process</b></td>
+  </tr>';
