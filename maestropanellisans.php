@@ -210,3 +210,7 @@ function maestropanellisans_output( $vars ) {
     <td><b>Addons</b></td>
 	<td><b>Process</b></td>
   </tr>';
+  $countbg=0;
+  $countresults=0;
+foreach ($licenselist as $licensedet){
+	if ($_POST["licensestatus"] == ""){
