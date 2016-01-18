@@ -214,3 +214,7 @@ function maestropanellisans_output( $vars ) {
   $countresults=0;
 foreach ($licenselist as $licensedet){
 	if ($_POST["licensestatus"] == ""){
+    echo '<tr ' . ($countbg == 1 ? 'style="background-color: #CCC;" ondblclick="this.style.backgroundColor=\'#CCC\'"' : 'ondblclick="this.style.backgroundColor=\'\'"') . ' onclick="this.style.backgroundColor=\'#D9DAFF\';">
+    <td>' . $licensedet->licenseCode . '</td>
+    <td>' . $licensedet->licenseName . '</td>
+    <td>' . $licensedet->AssignedIp . '</td>
