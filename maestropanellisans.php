@@ -222,3 +222,7 @@ foreach ($licenselist as $licensedet){
     <td>' . $licensedet->Status . '</td>
     <td>' . $licensedet->AutoRenew . '</td>
 	<td>';
+	$addonlist="";
+	if (count($licensedet->Addons) > 0){
+		foreach($licensedet->Addons as $addon){
+			$addonlist.= $addon->Name . "=" . $addon->Value . ",";
