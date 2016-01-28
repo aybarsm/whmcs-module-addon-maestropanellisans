@@ -226,3 +226,7 @@ foreach ($licenselist as $licensedet){
 	if (count($licensedet->Addons) > 0){
 		foreach($licensedet->Addons as $addon){
 			$addonlist.= $addon->Name . "=" . $addon->Value . ",";
+		}
+	$addonlist=rtrim($addonlist, ",");
+	}else {
+		$addonlist="None";
