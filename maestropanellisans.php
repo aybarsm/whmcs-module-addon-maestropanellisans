@@ -230,3 +230,7 @@ foreach ($licenselist as $licensedet){
 	$addonlist=rtrim($addonlist, ",");
 	}else {
 		$addonlist="None";
+	}
+	echo $addonlist . '</td>
+	<td>';
+	if ($licensedet->Status == 'Active'){
