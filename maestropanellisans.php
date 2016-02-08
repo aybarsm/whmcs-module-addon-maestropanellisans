@@ -238,3 +238,7 @@ foreach ($licenselist as $licensedet){
 	{
 		FormSubmit(this.options[this.selectedIndex].value, \'' . $licensedet->licenseCode . '\', \'' . ($licensedet->AutoRenew == "True" ? "Disable" : "Enable") . '\');
 	};
+	">
+    <option value="0">&nbsp;</option>
+    <option value="ReissueLicense">Reissue</option>
+	<option value="ToggleAutoRenew">' . ($licensedet->AutoRenew == "True" ? "Disable" : "Enable") . ' Auto Renew</option>
