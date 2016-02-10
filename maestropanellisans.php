@@ -242,3 +242,7 @@ foreach ($licenselist as $licensedet){
     <option value="0">&nbsp;</option>
     <option value="ReissueLicense">Reissue</option>
 	<option value="ToggleAutoRenew">' . ($licensedet->AutoRenew == "True" ? "Disable" : "Enable") . ' Auto Renew</option>
+	<option value="CancelLicense">Cancel License</option>
+    </select>';
+	}else{
+		echo '';
