@@ -246,3 +246,7 @@ foreach ($licenselist as $licensedet){
     </select>';
 	}else{
 		echo '';
+	}
+	echo '
+	</td>
+  </tr>';
