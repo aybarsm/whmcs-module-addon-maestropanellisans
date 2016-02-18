@@ -250,3 +250,7 @@ foreach ($licenselist as $licensedet){
 	echo '
 	</td>
   </tr>';
+  if ($countbg == 1) {
+		$countbg=0;
+	}else {
+		$countbg=1;
