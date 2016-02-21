@@ -254,3 +254,7 @@ foreach ($licenselist as $licensedet){
 		$countbg=0;
 	}else {
 		$countbg=1;
+	}
+	$countresults++;
+ }elseif ($licensedet->Status == $_POST["licensestatus"]){
+	 echo '<tr ' . ($countbg == 1 ? 'style="background-color: #CCC;" ondblclick="this.style.backgroundColor=\'#CCC\'"' : 'ondblclick="this.style.backgroundColor=\'\'"') . ' onclick="this.style.backgroundColor=\'#D9DAFF\';">
