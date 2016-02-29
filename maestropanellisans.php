@@ -262,3 +262,7 @@ foreach ($licenselist as $licensedet){
     <td>' . $licensedet->licenseName . '</td>
     <td>' . $licensedet->AssignedIp . '</td>
 	<td>' . date("d.m.Y", strtotime( $licensedet->Expiration ) ) . '</td>
+    <td>' . $licensedet->Status . '</td>
+    <td>' . $licensedet->AutoRenew . '</td>
+	<td>';
+	$addonlist="";
