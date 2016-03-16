@@ -15,3 +15,7 @@ function InitializeAPIGlobals(){
 		$GLOBALS['WHMCS_SYSTEM']='bilrom';
 	}
 	elseif (strstr($GLOBALS['WHMCS_SYSTEMURL'], 'alastyr')) {
+		$GLOBALS['WHMCS_SYSTEM']='alastyr';
+	
+	}
+}
