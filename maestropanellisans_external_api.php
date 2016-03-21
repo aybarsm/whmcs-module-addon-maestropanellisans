@@ -19,3 +19,9 @@ function InitializeAPIGlobals(){
 	
 	}
 }
+
+function ArrayTOPost($data){
+	$postelement="";
+	foreach ($data as $key => $value) {
+		$postelement.=$key . "=" . $value . "&";
+	}
