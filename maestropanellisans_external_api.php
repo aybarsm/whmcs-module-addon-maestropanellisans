@@ -25,3 +25,8 @@ function ArrayTOPost($data){
 	foreach ($data as $key => $value) {
 		$postelement.=$key . "=" . $value . "&";
 	}
+	$postelement=rtrim($postelement, "&");
+	return $postelement;
+}
+
+if ($apikey == $_GET["apikey"]){
