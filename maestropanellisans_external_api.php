@@ -30,3 +30,8 @@ function ArrayTOPost($data){
 }
 
 if ($apikey == $_GET["apikey"]){
+	InitializeAPIGlobals();
+	$p=$_GET["p"];
+	if ($p == "new_license"){
+		$licensetype=$_POST["licensetype"];
+		$serviceid=$_POST["serviceid"];
