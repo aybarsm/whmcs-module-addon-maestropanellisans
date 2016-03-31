@@ -35,3 +35,8 @@ if ($apikey == $_GET["apikey"]){
 	if ($p == "new_license"){
 		$licensetype=$_POST["licensetype"];
 		$serviceid=$_POST["serviceid"];
+		$licenseip=$_POST["ip"];
+		$licensename=$_POST["licensename"];
+		$params=ModuleBuildParams($serviceid);
+		$sonuc=maestropanellisans_createlicense($licensename, $licensetype, $licenseip, "1");
+		print ArrayTOPost($sonuc) . "&p=$p&licensetype=$licensetype&serviceid=$serviceid&licenseip=$licenseip";
