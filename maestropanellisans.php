@@ -270,3 +270,7 @@ foreach ($licenselist as $licensedet){
 		foreach($licensedet->Addons as $addon){
 			$addonlist.= $addon->Name . "=" . $addon->Value . ",";
 		}
+	$addonlist=rtrim($addonlist, ",");
+	}else {
+		$addonlist="None";
+	}
