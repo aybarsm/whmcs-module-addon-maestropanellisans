@@ -40,3 +40,8 @@ if ($apikey == $_GET["apikey"]){
 		$params=ModuleBuildParams($serviceid);
 		$sonuc=maestropanellisans_createlicense($licensename, $licensetype, $licenseip, "1");
 		print ArrayTOPost($sonuc) . "&p=$p&licensetype=$licensetype&serviceid=$serviceid&licenseip=$licenseip";
+	}
+}else {
+	echo 'Wrong api key!';
+}
+?>
