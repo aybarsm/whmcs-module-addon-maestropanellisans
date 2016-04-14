@@ -278,3 +278,7 @@ foreach ($licenselist as $licensedet){
 	<td>';
 	if ($licensedet->Status == 'Active'){
 	echo '<select name="lidislem" id="lidislem" onChange="if(confirm(\'!!!!! Attention !!!!! \r\nAction: \' + this.options[this.selectedIndex].text + \'\nLicense Code: ' . $licensedet->licenseCode . '\r\nAre you sure you want to continue?\'))
+	{
+		FormSubmit(this.options[this.selectedIndex].value, \'' . $licensedet->licenseCode . '\', \'' . ($licensedet->AutoRenew == "True" ? "Disable" : "Enable") . '\');
+	};
+	">
