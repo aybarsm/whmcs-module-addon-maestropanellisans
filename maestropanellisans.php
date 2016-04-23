@@ -290,3 +290,7 @@ foreach ($licenselist as $licensedet){
 	}else{
 		echo 'N/A';
 	}
+	echo '
+	</td>
+  </tr>';
+  if ($countbg == 1) {
