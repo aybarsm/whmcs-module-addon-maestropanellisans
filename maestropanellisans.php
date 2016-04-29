@@ -298,3 +298,7 @@ foreach ($licenselist as $licensedet){
 	}else {
 		$countbg=1;
 	}
+$countresults++;
+ }
+}
+ 
