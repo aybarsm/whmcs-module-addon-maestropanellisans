@@ -302,3 +302,7 @@ $countresults++;
  }
 }
  
+  echo '
+</table>
+</td>
+  </tr>
