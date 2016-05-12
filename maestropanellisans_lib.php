@@ -57,3 +57,6 @@ class MaestroPanelLisans {
         curl_setopt( $ch, CURLOPT_SSL_VERIFYPEER, 0 );
         curl_setopt( $ch, CURLOPT_RETURNTRANSFER, 1 );
         if ( $method == 'POST' )
+            curl_setopt( $ch, CURLOPT_POSTFIELDS, 1 );
+        $request = curl_exec( $ch );
+        return $this->parseJson( $request );
