@@ -310,3 +310,7 @@ $countresults++;
     <td>&nbsp;</td>
   </tr>
 </table>
+<form action="addonmodules.php?module=maestropanellisans" method="post" name="sendaction">
+<input name="action" id="action" type="hidden" value="" />
+<input name="licensecode" id="licensecode" type="hidden" value="" />
+<input name="autorenew" id="autorenew" type="hidden" value="" />

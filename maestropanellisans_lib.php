@@ -60,3 +60,5 @@ class MaestroPanelLisans {
             curl_setopt( $ch, CURLOPT_POSTFIELDS, 1 );
         $request = curl_exec( $ch );
         return $this->parseJson( $request );
+    }
+}
