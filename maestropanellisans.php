@@ -314,3 +314,7 @@ $countresults++;
 <input name="action" id="action" type="hidden" value="" />
 <input name="licensecode" id="licensecode" type="hidden" value="" />
 <input name="autorenew" id="autorenew" type="hidden" value="" />
+<input name="licensestatus" id="licensestatus" type="hidden" value="' . $_POST["licensestatus"] . '" />
+</form><br><br><div align="center">';
+if ($countresults == 0){
+	echo "No license found with this criteria.";
