@@ -318,3 +318,7 @@ $countresults++;
 </form><br><br><div align="center">';
 if ($countresults == 0){
 	echo "No license found with this criteria.";
+}elseif ($countresults == 1){
+	echo "1 license found with this criteria.";
+}else {
+	echo $countresults . " licenses found with this criteria.";
