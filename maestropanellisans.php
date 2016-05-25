@@ -322,3 +322,6 @@ if ($countresults == 0){
 	echo "1 license found with this criteria.";
 }else {
 	echo $countresults . " licenses found with this criteria.";
+}
+echo '</div>';
+}
